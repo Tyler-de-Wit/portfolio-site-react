@@ -27,7 +27,7 @@ const projectCards: Project[] = [
     liveSitelinkHref: "https://at3-web-app-using-frameworks-tyler.vercel.app/",
     liveSitelinkText: "Live Demo",
     repositorylinkHref:
-      "https://github.com/Tyler-de-Wit/at3-web-app-using-frameworks-Tyler-de-Wit",
+      "https://github.com/Tyler-de-Wit/project-management-application-nextjs",
     repositorylinkText: "Source Code",
     projectSkills: [
       {
