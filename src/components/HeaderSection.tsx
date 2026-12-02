@@ -38,8 +38,8 @@ const HeaderSection = () => {
                 I am a young and eager web developer who has skills and
                 qualifications in both front-end and back-end. I am always
                 looking to learn new things and undertake challenges. Check out
-                some of my previous projects below or contact me to discuss an
-                opportunity.
+                some of my previous projects below or contact me to learn more
+                about me.
               </p>
               <a
                 href="#my-work"

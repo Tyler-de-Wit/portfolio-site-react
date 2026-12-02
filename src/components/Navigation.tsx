@@ -28,10 +28,10 @@ function Navigation() {
               My Work
             </Nav.Link>
             <Nav.Link
-              href="#services"
+              href="#skills"
               className="nav-link fs-5 text-shadow-small"
             >
-              Services
+              Skills
             </Nav.Link>
             <Nav.Link
               href="#contact"

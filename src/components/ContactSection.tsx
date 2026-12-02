@@ -8,7 +8,6 @@ type apiData = {
     files: [];
     message: string;
     name: string;
-    service: string;
   };
   message: string;
   success: boolean;
@@ -20,7 +19,6 @@ const ContactSection = () => {
   const [formFieldData, setFormFieldData] = useState({
     name: "",
     email: "",
-    service: "",
     message: "",
   });
 
@@ -58,7 +56,6 @@ const ContactSection = () => {
       setFormFieldData({
         name: "",
         email: "",
-        service: "",
         message: "",
       });
     }
@@ -130,34 +127,6 @@ const ContactSection = () => {
           <div id="emailHelp" className="form-text secondary-text">
             This is only used to contact you about your enquiry.
           </div>
-        </div>
-        {/* Service */}
-        <div className="mb-3">
-          <label
-            htmlFor="contactService"
-            className="form-label fw-semibold body-text"
-          >
-            Service
-          </label>
-          <select
-            className="form-select"
-            aria-label="Select A Service"
-            id="contactService"
-            name="service"
-            value={formFieldData.service}
-            onChange={handleInputChange}
-            required
-          >
-            <option value="" disabled>
-              Select A Service
-            </option>
-            <option value="portfolio-website">Portfolio Website</option>
-            <option value="personal-blog">Personal Blog</option>
-            <option value="domain-name-hosting">Domain Name / Hosting</option>
-            <option value="website-seo">Website SEO</option>
-            <option value="accessibility-audit">Accessibility Audit</option>
-            <option value="other">Other</option>
-          </select>
         </div>
         {/* Message */}
         <div className="mb-3">

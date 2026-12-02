@@ -1,7 +1,7 @@
 import { useInView } from "react-intersection-observer";
 
-interface ServiceCardProps {
-  service: {
+interface SkillCardProps {
+  skill: {
     id: number;
     icon: string;
     title: string;
@@ -9,7 +9,7 @@ interface ServiceCardProps {
   };
 }
 
-const ServiceCard = ({ service }: ServiceCardProps) => {
+const SkillCard = ({ skill }: SkillCardProps) => {
   const { ref, inView } = useInView({
     triggerOnce: true,
     threshold: 0.2,
@@ -24,14 +24,12 @@ const ServiceCard = ({ service }: ServiceCardProps) => {
       ref={ref}
     >
       <div className="card-body">
-        <i className={`${service.icon} heading-text`}></i>
-        <h3 className="card-title fs-5 d-inline heading-text">
-          {service.title}
-        </h3>
-        <p className="card-text body-text">{service.text}</p>
+        <i className={`${skill.icon} heading-text`}></i>
+        <h3 className="card-title fs-5 d-inline heading-text">{skill.title}</h3>
+        <p className="card-text body-text">{skill.text}</p>
       </div>
     </div>
   );
 };
 
-export default ServiceCard;
+export default SkillCard;

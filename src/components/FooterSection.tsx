@@ -16,9 +16,9 @@ const FooterSection = () => {
               alt="Site Logo"
             />
             <p className="text-light text-justify">
-              This site is my personal portfolio where I am showcasing all of my
-              previous projects along with my skillset and the services that I
-              offer. Feel free to check out some of my current live sites in the{" "}
+              This site is my personal portfolio where I am showcasing some
+              information about me, all of my previous projects and my skillset.
+              Feel free to check out some of my current live sites in the{" "}
               <a href="#my-work" className="link-text">
                 My Work
               </a>{" "}
@@ -51,8 +51,8 @@ const FooterSection = () => {
                 </a>
               </li>
               <li className="mb-2">
-                <a href="#services" className="link-text">
-                  Services
+                <a href="#skills" className="link-text">
+                  Skills
                 </a>
               </li>
               <li className="mb-2">

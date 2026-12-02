@@ -40,6 +40,16 @@ const AboutSection = () => {
                 {/* Frameworks / Libraries */}
                 <h3 className="fs-4 heading-text">Frameworks</h3>
                 <ul className="list-group mb-5">
+                  <li className="list-group-item list-group-item-action card-background thin-border text-laravel">
+                    <img
+                      src={laravelIcon}
+                      width={25}
+                      height={25}
+                      className="mb-1 me-3"
+                      alt="Laravel Icon"
+                    />
+                    Laravel
+                  </li>
                   <li className="list-group-item list-group-item-action card-background thin-border text-next">
                     <img
                       src={nextjsIcon}
@@ -59,16 +69,6 @@ const AboutSection = () => {
                       alt="React Icon"
                     />
                     React
-                  </li>
-                  <li className="list-group-item list-group-item-action card-background thin-border text-laravel">
-                    <img
-                      src={laravelIcon}
-                      width={25}
-                      height={25}
-                      className="mb-1 me-3"
-                      alt="Laravel Icon"
-                    />
-                    Laravel
                   </li>
                   <li className="list-group-item list-group-item-action card-background thin-border text-wordpress">
                     <img
@@ -109,15 +109,15 @@ const AboutSection = () => {
                 {/* Languages */}
                 <h3 className="fs-4 heading-text">Languages</h3>
                 <ul className="list-group mb-5">
-                  <li className="list-group-item list-group-item-action card-background thin-border text-js">
+                  <li className="list-group-item list-group-item-action card-background thin-border text-php">
                     <img
-                      src={javascriptIcon}
+                      src={phpIcon}
                       width={25}
                       height={25}
                       className="mb-1 me-3"
-                      alt="JavaScript Icon"
+                      alt="PHP Icon"
                     />
-                    JavaScript
+                    PHP
                   </li>
                   <li className="list-group-item list-group-item-action card-background thin-border text-ts">
                     <img
@@ -129,15 +129,15 @@ const AboutSection = () => {
                     />
                     TypeScript
                   </li>
-                  <li className="list-group-item list-group-item-action card-background thin-border text-php">
+                  <li className="list-group-item list-group-item-action card-background thin-border text-js">
                     <img
-                      src={phpIcon}
+                      src={javascriptIcon}
                       width={25}
                       height={25}
                       className="mb-1 me-3"
-                      alt="PHP Icon"
+                      alt="JavaScript Icon"
                     />
-                    PHP
+                    JavaScript
                   </li>
                   <li className="list-group-item list-group-item-action card-background thin-border text-css">
                     <img
@@ -228,19 +228,20 @@ const AboutSection = () => {
           <div className="col-12 col-lg-6 mb-4">
             <h2 className="fs-6 m-0 heading-text">Who am I?</h2>
             <h3 className="fs-1 mb-3 heading-text text-shadow-small">
-              Web Development Freelancer
+              Full Stack Developer
             </h3>
             <p className="text-justify body-text mb-4">
-              I have a passion for creating pleasurable front-end layouts that
-              are largely focused on UX and Accessibility. As well as functional
+              I have a passion for creating intuitive front-end layouts that are
+              largely focused on UX and accessibility, as well as functional
               back-end systems that help you achieve your goals. Some of my
-              other hobbies include photography, guitars, music and aviation
-              which I like to spend my free time indulging in.
+              other hobbies include photography, playing guitar, music and
+              aviation which I like to spend my free time indulging in.
             </p>
             <p className="text-justify body-text mb-2">
-              In the 3 years after graduating high school I have been working
-              towards a full stack certification at North Metropolitan TAFE. The
-              qualifications that I have completed during this time include the:
+              In the three years after graduating high school I have been
+              working towards a full-stack qualifications at North Metropolitan
+              TAFE. The qualifications that I have completed during this time
+              include the:
             </p>
             <ul className="body-text mb-4">
               <li>
@@ -253,14 +254,35 @@ const AboutSection = () => {
                 Diploma of Information Technology (Back End Web Development)
               </li>
             </ul>
+            <p className="text-justify body-text mb-4">
+              My favourite framework to work with would have to be Laravel as
+              it's object-oriented nature and extensive out-of-the-box features
+              make it very efficient and rewarding to develop with. I am a big
+              stickler when it comes to neatness, especially with code quality
+              which is why I also enjoy using TypeScript, not just to catch
+              errors early but to create clean, maintainable and
+              self-documenting code to benefit the next developer.
+            </p>
+            <p className="text-justify body-text mb-4">
+              Recently, as part of my Back End Diploma, I have been encouraged
+              to utilise large language models (LLMs) to assist with coding. I
+              was against the idea at first, as I had always believed that using
+              AI to write code would hinder my learning. However, after giving
+              it a fair chance, I now realise that software development is more
+              about understanding fundamental concepts and being able to make
+              justified design decisions than simply memorising syntax.
+            </p>
             <p className="text-justify body-text mb-5">
-              I can set up a personal blog site for you to document your
-              interests. I can create a personal portfolio site just like this
-              one, to showcase your skills to the world. I can create a
-              fullstack application with authenticated users to help you run a
-              business or complete tasks. I always enjoy learning and creating
-              new things so feel free to get in touch and i'll do my best to
-              fulfill your ideas.
+              This has changed my perspective on how developers should approach
+              AI-assisted development. I now believe that LLMs can be valuable
+              tools when coding. However, the developer's focus should be on
+              providing clear and detailed instructions, restricting the LLM to
+              the scope of the project or task, reviewing and testing its
+              output, and efficiently managing resource and credit usage, rather
+              than simply saying "build this" and committing the changes to the
+              repository. Ultimately, the developer should remain responsible
+              for the quality, security and maintainability of the code being
+              produced.
             </p>
             <p className="secondary-text">
               <strong>Email:</strong> tylerdewitdev@gmail.com

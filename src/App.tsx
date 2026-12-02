@@ -2,7 +2,7 @@ import "./App.css";
 import HeaderSection from "./components/HeaderSection";
 import AboutSection from "./components/AboutSection";
 import MyWorkSection from "./components/MyWorkSection";
-import ServicesSection from "./components/ServicesSection";
+import SkillsSection from "./components/SkillsSection";
 import ContactSection from "./components/ContactSection";
 import FooterSection from "./components/FooterSection";
 
@@ -21,8 +21,8 @@ function App() {
         </section>
         <div className="container mb-5 mt-4">
           <div className="row g-5">
-            <section id="services" className="col-12 col-lg-6">
-              <ServicesSection />
+            <section id="skills" className="col-12 col-lg-6">
+              <SkillsSection />
             </section>
             <section id="contact" className="col-12 col-lg-6">
               <ContactSection />
